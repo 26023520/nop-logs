@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8qnngha1\main.py", line 8
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ozxp3p_z\main.py", line 8
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2_o4s9sy\main.py", line 8
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ci13ipwi\main.py", line 8
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1inzrka1\main.py", line 8
+    esle:
+    ^^^^
+SyntaxError: invalid syntax. Did you mean 'else'?

@@ -16,3 +16,9 @@ Traceback (most recent call last):
     b=set(map(int,input().split()))
                   ~~~~~^^
 EOFError: EOF when reading a line
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-n1u_h5tn\main.py", line 2, in <module>
+    b=set(map(int,input().split()))
+                  ~~~~~^^
+EOFError: EOF when reading a line

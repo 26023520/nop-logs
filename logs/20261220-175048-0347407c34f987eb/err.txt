@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ownuj0uk\main.py", line 18
+    nums=[int(x) for i=x in s.split(",")] if s else []
+                      ^
+SyntaxError: 'in' expected after for-loop variables
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8w_p8ajj\main.py", line 18
+    nums=[int(x) for i=x in s.split(",")] if s else []
+                      ^
+SyntaxError: 'in' expected after for-loop variables
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-se5l1ph0\main.py", line 18
+    nums=[int(x) for i=x in s.split(",")] if s else []
+                      ^
+SyntaxError: 'in' expected after for-loop variables
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-bfh4atwn\main.py", line 18
+    nums=[int(x) for i=x in s.split(",")] if s else []
+                      ^
+SyntaxError: 'in' expected after for-loop variables
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p_y2ke5p\main.py", line 18
+    nums=[int(x) for i=x in s.split(",")] if s else []
+                      ^
+SyntaxError: 'in' expected after for-loop variables

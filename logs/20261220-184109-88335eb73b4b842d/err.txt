@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qjfu8l_7\main.py", line 13, in <module>
+    print(test(s))
+          ~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qjfu8l_7\main.py", line 10, in test
+    stack.append(char)
+    ^^^^^
+NameError: name 'stack' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-53ydfgq6\main.py", line 13, in <module>
+    print(test(s))
+          ~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-53ydfgq6\main.py", line 10, in test
+    stack.append(char)
+    ^^^^^
+NameError: name 'stack' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-545dndlp\main.py", line 13, in <module>
+    print(test(s))
+          ~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-545dndlp\main.py", line 10, in test
+    stack.append(char)
+    ^^^^^
+NameError: name 'stack' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0s0d7s04\main.py", line 13, in <module>
+    print(test(s))
+          ~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0s0d7s04\main.py", line 10, in test
+    stack.append(char)
+    ^^^^^
+NameError: name 'stack' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pw7k6pnx\main.py", line 13, in <module>
+    print(test(s))
+          ~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pw7k6pnx\main.py", line 10, in test
+    stack.append(char)
+    ^^^^^
+NameError: name 'stack' is not defined

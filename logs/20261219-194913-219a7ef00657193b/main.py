@@ -1,0 +1,11 @@
+a,b,c,d=May,Troi,Cua,Em
+res=[]
+a.append(res)
+b.append(res)
+c.append(res)
+d.append(res)
+C=res[0]
+D=res[1]
+A=res[2]
+B=res[3]
+print(A,B,C,D)

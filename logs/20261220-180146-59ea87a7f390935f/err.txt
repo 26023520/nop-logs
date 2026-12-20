@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p4d0z6ve\main.py", line 3
+    if (len(a)>1 and a[0]>a[-1] or (len(b)>1 and b[0]>b[-1]):
+                                                            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mm3xmsqj\main.py", line 3
+    if (len(a)>1 and a[0]>a[-1] or (len(b)>1 and b[0]>b[-1]):
+                                                            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-smfn9s8n\main.py", line 3
+    if (len(a)>1 and a[0]>a[-1] or (len(b)>1 and b[0]>b[-1]):
+                                                            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jxw61bd2\main.py", line 3
+    if (len(a)>1 and a[0]>a[-1] or (len(b)>1 and b[0]>b[-1]):
+                                                            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-fq3nig8a\main.py", line 3
+    if (len(a)>1 and a[0]>a[-1] or (len(b)>1 and b[0]>b[-1]):
+                                                            ^
+SyntaxError: invalid syntax

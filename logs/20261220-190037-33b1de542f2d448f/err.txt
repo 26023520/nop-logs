@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-v0op05pj\main.py", line 6, in <module>
+    for i in range(2,int(x**0,5)+1):
+                     ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-d8bcccyc\main.py", line 6, in <module>
+    for i in range(2,int(x**0,5)+1):
+                     ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2esdf1ur\main.py", line 6, in <module>
+    for i in range(2,int(x**0,5)+1):
+                     ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-v456keob\main.py", line 6, in <module>
+    for i in range(2,int(x**0,5)+1):
+                     ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-bvt6axha\main.py", line 6, in <module>
+    for i in range(2,int(x**0,5)+1):
+                     ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ogdhu8f9\main.py", line 4
+    expect EOFError:
+    ^^^^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jdddnd2b\main.py", line 4
+    expect EOFError:
+    ^^^^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ztv8jv91\main.py", line 4
+    expect EOFError:
+    ^^^^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-s3vcgrx3\main.py", line 4
+    expect EOFError:
+    ^^^^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qvi6_8u1\main.py", line 4
+    expect EOFError:
+    ^^^^^^
+SyntaxError: expected 'except' or 'finally' block

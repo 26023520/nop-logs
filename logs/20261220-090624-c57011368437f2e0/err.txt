@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-m6icrvc4\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xd7uimut\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-um_izbfj\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-zdld_c3e\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0k9l6iq8\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-apsbzxwm\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6ud1gf_2\main.py", line 9
+    return curr
+               ^
+IndentationError: unindent does not match any outer indentation level

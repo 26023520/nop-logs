@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-llcalfa1\main.py", line 5
+    if a[i]>a{i-1]:
+                 ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-nq57am30\main.py", line 5
+    if a[i]>a{i-1]:
+                 ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mhniooop\main.py", line 5
+    if a[i]>a{i-1]:
+                 ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-omfu4926\main.py", line 5
+    if a[i]>a{i-1]:
+                 ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-bghts07r\main.py", line 5
+    if a[i]>a{i-1]:
+                 ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'

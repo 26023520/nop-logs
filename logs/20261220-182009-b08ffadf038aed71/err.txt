@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lo1niqe_\main.py", line 3
+    ans s None
+        ^
+SyntaxError: invalid syntax. Did you mean 'is'?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-wrlihh7t\main.py", line 3
+    ans s None
+        ^
+SyntaxError: invalid syntax. Did you mean 'is'?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-zy2tjzyk\main.py", line 3
+    ans s None
+        ^
+SyntaxError: invalid syntax. Did you mean 'is'?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-4prles4l\main.py", line 3
+    ans s None
+        ^
+SyntaxError: invalid syntax. Did you mean 'is'?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-owkneqd1\main.py", line 3
+    ans s None
+        ^
+SyntaxError: invalid syntax. Did you mean 'is'?

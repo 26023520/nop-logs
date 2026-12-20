@@ -1,0 +1,27 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1xulyexh\main.py", line 8, in <module>
+    so_moi="".join(ans)
+TypeError: can only join an iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-us2lyr9l\main.py", line 10, in <module>
+    ans=so_moi
+        ^^^^^^
+NameError: name 'so_moi' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2zli2zea\main.py", line 10, in <module>
+    ans=so_moi
+        ^^^^^^
+NameError: name 'so_moi' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ldyipt11\main.py", line 8, in <module>
+    so_moi="".join(ans)
+TypeError: can only join an iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ddie_002\main.py", line 8, in <module>
+    so_moi="".join(ans)
+TypeError: can only join an iterable

@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-92lz08ie\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-zbn9ovl8\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-dx7ktgin\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-g_t83vhl\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jrkwajcv\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-rriiu6yf\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-teouswsh\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-b1oqo3mt\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-utn0_p8k\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-noodftul\main.py", line 9, in <module>
+    sum+=nums[i:j]
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'

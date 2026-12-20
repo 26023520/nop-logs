@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-topli5kj\main.py", line 4
+    if b=[]:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ea6hztun\main.py", line 4
+    if b=[]:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jdudv4sv\main.py", line 4
+    if b=[]:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xil822pv\main.py", line 4
+    if b=[]:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-sarmw_8c\main.py", line 4
+    if b=[]:
+       ^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

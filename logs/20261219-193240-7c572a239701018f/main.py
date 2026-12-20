@@ -1,0 +1,10 @@
+nums=list(map(int,input().split()))
+n=len(nums)
+res=[]
+for i in range(n):
+  count=0
+  for j in range(i+1,n):
+    if nums[j]<um[i]:
+      count+=1
+print(count)
+    

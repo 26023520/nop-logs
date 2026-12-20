@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-c_6yoki7\main.py", line 12, in <module>
+    kq=[item[i] for item in list]
+             ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-cbgg08_l\main.py", line 12, in <module>
+    kq=[item[i] for item in list]
+             ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8ue_4jls\main.py", line 12, in <module>
+    kq=[item[i] for item in list]
+             ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-j734ek0k\main.py", line 12, in <module>
+    kq=[item[i] for item in list]
+             ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-54lxr0cr\main.py", line 12, in <module>
+    kq=[item[i] for item in list]
+             ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

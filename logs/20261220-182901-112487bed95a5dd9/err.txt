@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-fc0mgm54\main.py", line 7
+    s[i],s[j]=s[j],s[i]
+    ^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-nr0gejxb\main.py", line 7
+    s[i],s[j]=s[j],s[i]
+    ^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-oe2wz13z\main.py", line 7
+    s[i],s[j]=s[j],s[i]
+    ^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-l_dld78w\main.py", line 7
+    s[i],s[j]=s[j],s[i]
+    ^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-5ggjxk_2\main.py", line 7
+    s[i],s[j]=s[j],s[i]
+    ^
+IndentationError: expected an indented block after 'if' statement on line 6
