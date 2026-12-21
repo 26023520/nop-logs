@@ -160,3 +160,30 @@ ple
 === #54 ===
 banana
 xa
+=== #55 ===
+banana
+ban
+=== #56 ===
+apple
+apl
+=== #57 ===
+ratatat
+rate
+=== #58 ===
+Banana
+BAN
+=== #59 ===
+hello
+xyz
+=== #60 ===
+letter
+tel
+=== #61 ===
+a
+abc
+=== #62 ===
+apple
+ple
+=== #63 ===
+banana
+xa

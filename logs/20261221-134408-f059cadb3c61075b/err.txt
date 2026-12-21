@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-m6ckfufn\main.py", line 3
+    print(f"{tong.:2f}")
+                 ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-fli9dj4i\main.py", line 3
+    print(f"{tong.:2f}")
+                 ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-byvdtsmy\main.py", line 3
+    print(f"{tong.:2f}")
+                 ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ctq8e2s5\main.py", line 3
+    print(f"{tong.:2f}")
+                 ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xqlcx9m2\main.py", line 3
+    print(f"{tong.:2f}")
+                 ^
+SyntaxError: f-string: expecting '=', or '!', or ':', or '}'

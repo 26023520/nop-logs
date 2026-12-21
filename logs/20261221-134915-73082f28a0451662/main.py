@@ -1,0 +1,3 @@
+n=float(input())
+tong=(n+10)*(1.4)
+print(tong)

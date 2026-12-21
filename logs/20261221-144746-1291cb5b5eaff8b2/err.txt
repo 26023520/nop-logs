@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-60v0bry8\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-tahe77fn\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-woniunyc\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-if5bthdy\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6fc679qk\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-35penrny\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-bvip05oj\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p3v3zsgm\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #9 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-rwzbp04v\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?
+=== #10 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3tcz93k1\main.py", line 1
+    iport ast
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'import'?

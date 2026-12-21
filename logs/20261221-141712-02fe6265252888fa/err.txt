@@ -1,0 +1,27 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-k3v6il2q\main.py", line 18, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-k3v6il2q\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-n5hqu1jn\main.py", line 18, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-n5hqu1jn\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mvglos6_\main.py", line 18, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mvglos6_\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined

@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-osmi2kqd\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-osmi2kqd\main.py", line 5, in classifyNumber
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8kpv75h9\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8kpv75h9\main.py", line 5, in classifyNumber
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-d7xw9bf9\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-d7xw9bf9\main.py", line 5, in classifyNumber
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-f28ipstm\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-f28ipstm\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7wff_z06\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7wff_z06\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vufub75d\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vufub75d\main.py", line 3, in classifyNumber
+    return Invalid
+           ^^^^^^^
+NameError: name 'Invalid' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p0dtm354\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-p0dtm354\main.py", line 5, in classifyNumber
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2oxk625j\main.py", line 19, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2oxk625j\main.py", line 5, in classifyNumber
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line

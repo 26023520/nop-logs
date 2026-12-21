@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jh3oo5q3\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-wd8rh7ah\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-gwzyazr8\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-t2uitok3\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-uhpcw4h9\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-u07ao32r\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-h71swlo7\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-kjftgp1z\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-d7h9k31h\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3ihbb9yr\main.py", line 2, in <module>
+    x=input()
+EOFError: EOF when reading a line

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-39rrvdpy\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xx5qsl6f\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3hdaswqd\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7d01mv_q\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2rz_kzz6\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2ru8r4je\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-114awfq3\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-845f07cu\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-18jxee25\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xcw4w3jh\main.py", line 2, in <module>
+    print(sort(ds))
+          ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?

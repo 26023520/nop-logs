@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qd46_hwp\main.py", line 12, in <module>
+    nums=ast_literal.eval(input().strip())
+         ^^^^^^^^^^^
+NameError: name 'ast_literal' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-usdj9rrt\main.py", line 12, in <module>
+    nums=ast_literal.eval(input().strip())
+         ^^^^^^^^^^^
+NameError: name 'ast_literal' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-n4t1e_ku\main.py", line 12, in <module>
+    nums=ast_literal.eval(input().strip())
+         ^^^^^^^^^^^
+NameError: name 'ast_literal' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3dsq0aqv\main.py", line 12, in <module>
+    nums=ast_literal.eval(input().strip())
+         ^^^^^^^^^^^
+NameError: name 'ast_literal' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-rb5kgbtx\main.py", line 12, in <module>
+    nums=ast_literal.eval(input().strip())
+         ^^^^^^^^^^^
+NameError: name 'ast_literal' is not defined

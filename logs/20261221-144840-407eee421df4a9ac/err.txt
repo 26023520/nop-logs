@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-9nie4usz\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-_nbiqx02\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7ikipajk\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yr927cw9\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-miruown2\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lqt38ppd\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-kvv2dqmv\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-l_f90lxu\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #9 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-nfxu00ea\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'
+=== #10 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-44funvpf\main.py", line 2
+    ds=ast.literal_eval(int,input().split()))
+                                            ^
+SyntaxError: unmatched ')'

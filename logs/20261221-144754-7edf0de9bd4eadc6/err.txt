@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-eqdqz5k7\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-l7yr68ru\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-e5cp_v6a\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lnz63jss\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-wbvodhhj\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-fmtmnizv\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2n7fphbv\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-gwabv9k_\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0fhit0u3\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6wlj_57c\main.py", line 2, in <module>
+    ds=ast.literal_list(map(int,input().split()))
+       ^^^^^^^^^^^^^^^^
+AttributeError: module 'ast' has no attribute 'literal_list'. Did you mean '.literal_eval' instead of '.literal_list'?

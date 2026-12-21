@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ezd1x_0p\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-uzp5wuur\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0ta4oci2\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-quuyo7cv\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2x742fst\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lytlhiyb\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-g17n8tb9\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-zwjl6mt7\main.py", line 12
+    if len(res)==tong
+                     ^
+SyntaxError: expected ':'

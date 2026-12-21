@@ -1,0 +1,12 @@
+=== #1 ===
+A(3.0, 4.0) nam tren duong tron
+=== #2 ===
+A(0.0, 5.0) nam tren duong tron
+=== #3 ===
+A(5.0, 5.0) nam ngoai duong tron
+=== #4 ===
+A(2.1, 2.1) nam ngoai duong tron
+=== #5 ===
+A(4.5, 1.0) nam trong duong tron
+=== #6 ===
+A(4.75, 2.5) nam tren duong tron

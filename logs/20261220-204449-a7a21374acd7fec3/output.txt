@@ -1,0 +1,18 @@
+=== #1 ===
+UPPER
+=== #2 ===
+UPPER
+=== #3 ===
+LOWER
+=== #4 ===
+LOWER
+=== #5 ===
+LOWER
+=== #6 ===
+DIGIT
+=== #7 ===
+DIGIT
+=== #8 ===
+OTHER
+=== #9 ===
+OTHER

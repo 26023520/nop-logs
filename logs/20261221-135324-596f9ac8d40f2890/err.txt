@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3b25hdr6\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-40rtccf9\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-wjwgfcjg\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-c024qwjk\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-exjb0i6j\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-cpew5acc\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ex8dgk5a\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-u51jcdyc\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-nk6nn670\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-72mlb64f\main.py", line 2, in <module>
+    x,y=map(int,input().split())
+                ~~~~~^^
+EOFError: EOF when reading a line

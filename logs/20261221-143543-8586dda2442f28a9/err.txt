@@ -1,0 +1,120 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-2asow3ym\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-tu4ygpbu\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-klnwvrbn\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xurh8ubp\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-q_i8yrsn\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ca7rsf0c\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-m_05dmek\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yaqrhsey\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-4h8y1is1\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-212tbxjf\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-y8cmr7jj\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-rtyrevbt\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0p2jli4z\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-bd6egmu9\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-gqt3485p\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1gqdjd0o\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yay_ae54\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-641twazn\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7hlusppd\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-t3cig836\main.py", line 1, in <module>
+    x,y,n=map(int,input().split())
+    ^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)

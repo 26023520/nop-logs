@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ry_z9901\main.py", line 1
+    def binary_search(arr, left, right, target):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1r3l2biu\main.py", line 1
+    def binary_search(arr, left, right, target):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-19p40d32\main.py", line 1
+    def binary_search(arr, left, right, target):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jn7iaaip\main.py", line 1
+    def binary_search(arr, left, right, target):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0_zncp00\main.py", line 1
+    def binary_search(arr, left, right, target):
+IndentationError: unexpected indent

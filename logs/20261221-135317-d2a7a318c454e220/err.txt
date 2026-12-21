@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-mwsjn11v\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ipol2496\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ztfm8jjq\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-cv9fhf3b\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-82o5wq_w\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7xuholu1\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-4mp45lcl\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-f3c44pnk\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vif_72l3\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-83rxvqf3\main.py", line 6
+    if x**2-y**2=n:
+       ^^^^^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

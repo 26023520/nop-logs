@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yv6ueaim\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-yflqp1_6\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-spfy3lhp\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6k_p24gs\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-0twnwbv6\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-oq2vodwp\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-sru0wbzi\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-9bckudzd\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-kkugqhlu\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ushxe144\main.py", line 1, in <module>
+    x,y,n=amp(int,input().split())
+          ^^^
+NameError: name 'amp' is not defined

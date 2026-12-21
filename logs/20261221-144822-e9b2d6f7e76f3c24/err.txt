@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-gey2gcy8\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x000001491FBB84C0>
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1hp2nu_i\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x0000021A286784C0>
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-05ighafa\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x0000028CF82C8500>
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xx5k87km\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x000001DDC85F84C0>
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-i1x5ea7k\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x00000289502CC9C0>
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-5v1nr7tc\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x000001FABD568500>
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-br0zdiou\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x0000022BEE42EB40>
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-zel7s6hg\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x000001E479AD84C0>
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vv7klfh6\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x00000231214B84C0>
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-k1ao7aun\main.py", line 2, in <module>
+    ds=ast.literal_eval(map(int,input().split()))
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 64, in literal_eval
+    return _convert_literal(node_or_string)
+  File "C:\Users\thanh\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 114, in _convert_literal
+    raise ValueError(msg + f': {node!r}')
+ValueError: malformed node or string: <map object at 0x0000014A8525D8C0>

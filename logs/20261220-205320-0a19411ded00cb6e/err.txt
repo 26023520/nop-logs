@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-hiolxzap\main.py", line 10, in <module>
+    step+=1
+    ^^^^
+NameError: name 'step' is not defined. Did you mean: 'steps'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jve_za6r\main.py", line 10, in <module>
+    step+=1
+    ^^^^
+NameError: name 'step' is not defined. Did you mean: 'steps'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-tw3xplos\main.py", line 10, in <module>
+    step+=1
+    ^^^^
+NameError: name 'step' is not defined. Did you mean: 'steps'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6cfn0kl7\main.py", line 10, in <module>
+    step+=1
+    ^^^^
+NameError: name 'step' is not defined. Did you mean: 'steps'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-6zrmrauu\main.py", line 10, in <module>
+    step+=1
+    ^^^^
+NameError: name 'step' is not defined. Did you mean: 'steps'?

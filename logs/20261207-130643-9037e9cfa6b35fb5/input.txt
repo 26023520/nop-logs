@@ -48,3 +48,13 @@ id:1 id:2 id:1
 k:v
 === #25 ===
 name:Alice name:Bob age:20
+=== #26 ===
+a:1 b:2 a:3
+=== #27 ===
+x:10 y:20 z:30
+=== #28 ===
+id:1 id:2 id:1
+=== #29 ===
+k:v
+=== #30 ===
+name:Alice name:Bob age:20

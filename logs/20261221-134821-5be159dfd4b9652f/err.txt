@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-u7t0eebs\main.py", line 3, in <module>
+    print(f"{tong:.2f}")
+            ^^^^^^^^^^
+TypeError: unsupported format string passed to tuple.__format__
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lp_tv_xf\main.py", line 3, in <module>
+    print(f"{tong:.2f}")
+            ^^^^^^^^^^
+TypeError: unsupported format string passed to tuple.__format__
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pw3k66y1\main.py", line 3, in <module>
+    print(f"{tong:.2f}")
+            ^^^^^^^^^^
+TypeError: unsupported format string passed to tuple.__format__
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-txc085xy\main.py", line 3, in <module>
+    print(f"{tong:.2f}")
+            ^^^^^^^^^^
+TypeError: unsupported format string passed to tuple.__format__
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-62bof271\main.py", line 3, in <module>
+    print(f"{tong:.2f}")
+            ^^^^^^^^^^
+TypeError: unsupported format string passed to tuple.__format__

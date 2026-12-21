@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-btmew50h\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-n1ydh184\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-s4rv19qr\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-cmuhykib\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-q65_75vt\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ovyyc2qp\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-jbh6glsm\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pck0gpae\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-x130mvcx\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3_d2gvuh\main.py", line 1
+    import moduleport ast
+                      ^^^
+SyntaxError: invalid syntax

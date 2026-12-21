@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-t1cr29j5\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vdw_fvfl\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1_vqtey3\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-q_1svbwl\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-42p_jmys\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-lg3_pkt6\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-3cvi5muk\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-5z6noulk\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-xwrl4_xx\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-elt94d7i\main.py", line 2
+    len(ds)=n
+    ^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

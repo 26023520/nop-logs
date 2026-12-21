@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pgxebt12\main.py", line 1, in <module>
+    C=int(input())
+ValueError: invalid literal for int() with base 10: '36 100'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-dbdwx0z_\main.py", line 1, in <module>
+    C=int(input())
+ValueError: invalid literal for int() with base 10: '52 117'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-tba1gsyd\main.py", line 1, in <module>
+    C=int(input())
+ValueError: invalid literal for int() with base 10: '26 67'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7vcj16ad\main.py", line 1, in <module>
+    C=int(input())
+ValueError: invalid literal for int() with base 10: '78 194'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-qfksufhv\main.py", line 1, in <module>
+    C=int(input())
+ValueError: invalid literal for int() with base 10: '120 242'

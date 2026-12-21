@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-4jg65e_g\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-iez3bmi5\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-8uwozidj\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-j_l1i4qy\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-rdj4ts10\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-c628w4ac\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-5e05lpm1\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-vmi27kf3\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-pudmko7p\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-a_9o4c56\main.py", line 2, in <module>
+    ds=ast.literal_eval(int,input().split())
+TypeError: literal_eval() takes 1 positional argument but 2 were given

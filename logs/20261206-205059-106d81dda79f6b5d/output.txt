@@ -82,3 +82,17 @@ False
 False
 === #42 ===
 True
+=== #43 ===
+False
+=== #44 ===
+True
+=== #45 ===
+True
+=== #46 ===
+False
+=== #47 ===
+False
+=== #48 ===
+False
+=== #49 ===
+True

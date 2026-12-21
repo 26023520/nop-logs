@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7p4deoel\main.py", line 9, in <module>
+    n=n+reverse_num(n)
+        ~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-7p4deoel\main.py", line 2, in reverse_num
+    return int(str(x[::-1]))
+                   ~^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-evo8ykkf\main.py", line 9, in <module>
+    n=n+reverse_num(n)
+        ~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-evo8ykkf\main.py", line 2, in reverse_num
+    return int(str(x[::-1]))
+                   ~^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1eis6ybr\main.py", line 9, in <module>
+    n=n+reverse_num(n)
+        ~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-1eis6ybr\main.py", line 2, in reverse_num
+    return int(str(x[::-1]))
+                   ~^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-x9p1xtm3\main.py", line 9, in <module>
+    n=n+reverse_num(n)
+        ~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-x9p1xtm3\main.py", line 2, in reverse_num
+    return int(str(x[::-1]))
+                   ~^^^^^^
+TypeError: 'int' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ycirzvmv\main.py", line 9, in <module>
+    n=n+reverse_num(n)
+        ~~~~~~~~~~~^^^
+  File "C:\Users\thanh\AppData\Local\Temp\py-run-ycirzvmv\main.py", line 2, in reverse_num
+    return int(str(x[::-1]))
+                   ~^^^^^^
+TypeError: 'int' object is not subscriptable
